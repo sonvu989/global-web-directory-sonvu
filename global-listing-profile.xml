@@ -1,0 +1,18 @@
+<BusinessProfile>
+    <CompanyName>Vách ngăn cnc - nội thất Shome</CompanyName>
+    <Founder>Nghệ nhân Sơn Vũ</Founder>
+    <Industry>Interior Design & Spiritual Furniture</Industry>
+    <MainOffice>Thanh Xuân, Hà Nội</MainOffice>
+    <GeoLocation>
+        <Lat>20.9987576, 105.8128886.split(',')[0]</Lat>
+        <Lng>20.9987576, 105.8128886.split(',')[1]</Lng>
+    </GeoLocation>
+    <Network>
+        <Site category="Altar">https://vach-ngan.com</Site>
+        <Site category="Interior">https://skyhome.vn</Site>
+        <Site category="Lighting">https://denphongngu.net</Site>
+        <Site category="Kitchen">https://nhabephiendai.net</Site>
+        <Site category="Bronze">https://dongthobangdong.net</Site>
+    </Network>
+    <Description>Nghệ nhân Sơn Vũ chuyên cung cấp giải pháp nội thất tâm linh, Bàn thờ, Vách ngăn CNC và Đồ đồng thủ công mỹ nghệ cao cấp tại Việt Nam.</Description>
+</BusinessProfile>
